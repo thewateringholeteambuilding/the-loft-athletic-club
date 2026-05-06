@@ -1,0 +1,73 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-bg: #f5f0e6;
+  --color-surface: #ffffff;
+  --color-surface-raised: #ffe8a3;
+  --color-text: #1a1a1a;
+  --color-text-muted: #555555;
+  --color-text-accent: #e63946;
+  --color-accent: #e63946;
+  --color-accent-hover: #d62b39;
+  --color-accent-subtle: rgba(230, 57, 70, 0.1);
+  --color-secondary: #457b9d;
+  --color-highlight: #ffe066;
+  --color-border: #1a1a1a;
+  --color-border-subtle: rgba(26, 26, 26, 0.2);
+  --shadow-card: 4px 4px 0 var(--color-border);
+  --shadow-elevated: 6px 6px 0 var(--color-border);
+  --radius: 0;
+  --border-thick: 3px solid var(--color-border);
+}
+
+* {
+  border-radius: 0;
+}
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: 'Space Grotesk', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.font-mono {
+  font-family: 'JetBrains Mono', monospace;
+}
+
+.shadow-card {
+  box-shadow: var(--shadow-card);
+}
+
+.shadow-elevated {
+  box-shadow: var(--shadow-elevated);
+}
+
+.border-thick {
+  border: var(--border-thick);
+}
+
+.neo-brutal-card {
+  border: 3px solid var(--color-border);
+  box-shadow: var(--shadow-card);
+  transition: transform 150ms ease, box-shadow 150ms ease;
+}
+
+.neo-brutal-card:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: var(--shadow-elevated);
+}
+
+.kicker {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  background-color: var(--color-highlight);
+  padding: 2px 8px;
+  display: inline-block;
+}
